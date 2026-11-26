@@ -24,7 +24,7 @@ const ContactSection = () => {
           </a>
 
           <a
-            href="tel:9172935746"
+            href="tel:+14067637276"
             className="flex items-center gap-4 text-foreground hover:text-primary transition-colors group"
           >
             <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
@@ -32,7 +32,7 @@ const ContactSection = () => {
             </div>
             <div>
               <p className="text-sm text-muted-foreground">Phone</p>
-              <p className="font-medium">917.293.5746</p>
+              <p className="font-medium">406.763.7276</p>
             </div>
           </a>
 
